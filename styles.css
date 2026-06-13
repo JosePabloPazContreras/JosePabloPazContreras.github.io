@@ -1,0 +1,107 @@
+/* Reseteo básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif; /* Tipografía Serif como en la imagen */
+    color: #000000;
+    line-height: 1.4;
+    padding: 30px;
+    background-color: #ffffff;
+}
+
+/* Contenedor general centrado */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Banner superior azul con bordes redondeados */
+.main-header {
+    background-color: #0012cb; /* Azul intenso */
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 20px;
+    border-radius: 8px;
+    margin-bottom: 35px;
+}
+
+.main-header h1 {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Distribución de la página (Layout principal) */
+.content-wrapper {
+    display: flex;
+    gap: 50px; /* Espacio entre la columna izquierda y derecha */
+}
+
+/* Encabezados de secciones */
+h2 {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* Columna Izquierda (Datos del libro) */
+.sidebar {
+    flex: 1;
+    max-width: 240px;
+}
+
+.sidebar ul {
+    list-style-type: disc;
+    padding-left: 18px;
+}
+
+.sidebar li {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* Columna Derecha (Contenido Principal) */
+.main-content {
+    flex: 3;
+}
+
+.description-section p {
+    font-size: 14px;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+/* Sección de Contenido del Libro */
+.book-content {
+    margin-top: 30px;
+}
+
+.book-content h2 {
+    margin-bottom: 12px;
+}
+
+.sub-intro {
+    font-size: 14px;
+    margin-bottom: 18px;
+    color: #333333;
+}
+
+/* Sub-maquetación de 3 columnas inferiores */
+.three-columns {
+    display: flex;
+    gap: 25px;
+}
+
+.three-columns .col {
+    flex: 1;
+}
+
+.three-columns .col p {
+    font-size: 13.5px;
+    text-align: justify;
+    line-height: 1.4;
+}
